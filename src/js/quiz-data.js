@@ -1,4 +1,4 @@
-const QUIZ = {
+export const QUIZ = {
   title: '...кто ты после конца света?',
   intro: 'Конец света. На Земле ещё кое-что растёт. Всего четыре вида. К какому относишься ты?',
 
@@ -57,7 +57,7 @@ const QUIZ = {
       weak: 'Всё хорошее тоже можно проспать.',
       match: 'С Гнилью. Пока ты спишь, она готовит почву.',
       share: '«Разбудите, когда всё закончится».',
-      image: 'assets/results/spore.jpg',
+      image: new URL('../assets/results/spore.jpg', import.meta.url).href,
     },
     hypha: {
       name: 'Гифа',
@@ -65,7 +65,7 @@ const QUIZ = {
       weak: 'На тебе все держатся. А тебе на кого опереться?',
       match: 'Со Спорой. Кто-то же должен ввести её в курс дела, когда она проснётся.',
       share: '«Интернет лёг. Теперь интернет — это я».',
-      image: 'assets/results/hypha.jpg',
+      image: new URL('../assets/results/hypha.jpg', import.meta.url).href,
     },
     lichen: {
       name: 'Лишайник',
@@ -73,7 +73,7 @@ const QUIZ = {
       weak: 'Границы у вас закрыты.',
       match: 'С другим Лишайником. А с кем ещё?',
       share: '«Нас двое, камень один. Нам нормально».',
-      image: 'assets/results/lichen.jpg',
+      image: new URL('../assets/results/lichen.jpg', import.meta.url).href,
     },
     rot: {
       name: 'Гниль',
@@ -81,7 +81,7 @@ const QUIZ = {
       weak: 'Подозрительно быстро ты здесь освоился.',
       match: 'С Гифой. Она знает, где что лежит.',
       share: '«Ваши руины. Мой ужин».',
-      image: 'assets/results/rot.jpg',
+      image: new URL('../assets/results/rot.jpg', import.meta.url).href,
     },
   },
 };

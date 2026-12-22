@@ -13,16 +13,7 @@
 </head>
 <body class="light">
 
-<header class="header">
-  <a class="logo" href="index.html"><img src="assets/logo.png" alt=""><span class="wordmark">ПОСТ<i></i>ЭНД</span></a>
-  <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
-  <nav class="menu" id="menu">
-    <a href="articles.html" aria-current="page">Статьи</a>
-    <a href="tests.html">Тесты</a>
-    <a href="about.html">О нас</a>
-    <a class="pill" href="test.html">Пройти тест</a>
-  </nav>
-</header>
+<!-- @header current="articles" -->
 
 <main>
   <article>
@@ -153,22 +144,9 @@
   </article>
 </main>
 
-<footer class="footer">
-  <img class="footer-art" src="assets/footer.jpg" width="1920" height="640" alt="Пост-энд">
-  <div class="footer-links">
-    <nav aria-label="Разделы">
-      <a href="articles.html">Статьи</a>
-      <a href="tests.html">Тесты</a>
-      <a href="about.html">О нас</a>
-      <a href="test.html">Пройти тест</a>
-      <a href="styleguide.html">Стайлгайд</a>
-    </nav>
-    <small>© 2026 Пост-энд. Медиа о конце света.</small>
-    <a class="pill" href="#">Наверх</a>
-  </div>
-</footer>
+<!-- @footer -->
 
-<script src="js/menu.js"></script>
-<script src="js/highlight.js"></script>
+<script type="module" src="js/menu.js"></script>
+<script type="module" src="js/highlight.js"></script>
 </body>
 </html>

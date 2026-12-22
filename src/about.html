@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>О нас | Пост-энд</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/about.css">
+</head>
+<body class="light">
+
+<!-- @header current="about" -->
+
+<main>
+  <section class="intro">
+    <h1>Конец<br>не последняя<br>страница</h1>
+  </section>
+
+  <section class="story">
+    <div>
+      <p>Пост-энд — медиа о конце света: каким его показывают в кино и играх, чего мы боимся и что останется после нас.</p>
+      <p>Наш символ — плесень. Ей не нужны люди: она растёт на хлебе, бумаге и проводах и живёт на том, что осталось.</p>
+    </div>
+    <img class="mold" src="assets/colony-live.png" width="1040" height="840" alt="Живая лаймовая колония плесени, полная спор">
+  </section>
+
+  <section class="grows">
+    <h2>Что здесь растёт</h2>
+    <p>Четыре темы статей и два вида тестов. Колонию можно подбросить, а нажатием открыть раздел.</p>
+    <div class="dish" id="dish">
+      <a class="colony colony-lime" href="articles.html" style="--turn: 20deg"><span>Биология</span></a>
+      <a class="colony colony-lime" href="articles.html" style="--turn: 140deg"><span>Общество</span></a>
+      <a class="colony colony-lime" href="articles.html" style="--turn: 250deg"><span>Архив</span></a>
+      <a class="colony colony-lime" href="articles.html" style="--turn: 80deg"><span>Руины</span></a>
+      <a class="colony colony-mint" href="tests.html" style="--turn: 200deg"><span>Что ты знаешь</span></a>
+      <a class="colony colony-blue" href="tests.html" style="--turn: 310deg"><span>Кто ты</span></a>
+    </div>
+  </section>
+
+  <section class="principles">
+    <h2>Принципы</h2>
+    <ul class="principle-list">
+      <li class="principle">
+        <img src="assets/stickers/skull.svg" alt="Стикер: череп и кости">
+        <h3>Не пугаем</h3>
+        <p>Конец света для нас тема, а не способ напугать. Пишем спокойно, без кликбейта и паники.</p>
+      </li>
+      <li class="principle">
+        <img src="assets/stickers/microbe.svg" alt="Стикер: бактерия">
+        <h3>Проверяем</h3>
+        <p>Опираемся на исследования и документы. В конце каждой статьи список источников, по которому можно всё перепроверить.</p>
+      </li>
+      <li class="principle">
+        <img src="assets/stickers/alien.svg" alt="Стикер: голова пришельца">
+        <h3>Вымысел всерьёз</h3>
+        <p>Кино, игры и книги о конце света разбираем как культуру: что в них правда, что выдумка и почему мы им верим.</p>
+      </li>
+      <li class="principle">
+        <img src="assets/stickers/biohazard.svg" alt="Стикер: знак биологической опасности">
+        <h3>Сырое не выдаём</h3>
+        <p>Материал, который ещё не дописан, закрыт на карантин. Открываем, когда он готов.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="authors">
+    <h2>Авторы</h2>
+    <div class="author-list">
+    <figure class="author-card">
+      <img src="assets/authors/riarim.png" width="1000" height="583" alt="Удостоверение полевого корреспондента последних дней: RiaRim. Специализация: зомби-апокалипсис, пандемия, антиутопия. Навык выживания: Пережила три волны: чума, ковид и Plants vs Zombies.">
+    </figure>
+    <figure class="author-card">
+      <img src="assets/authors/m-reznik.png" width="1000" height="583" alt="Удостоверение полевого корреспондента последних дней: M.Reznik. Специализация: ядерная зима, зомби-апокалипсис, постапокалипсис. Навык выживания: Найдёт работающий плеер даже среди руин.">
+    </figure>
+    </div>
+  </section>
+</main>
+
+<!-- @footer -->
+
+<script type="module" src="js/menu.js"></script>
+<script type="module" src="js/highlight.js"></script>
+<script type="module" src="js/about.js"></script>
+</body>
+</html>

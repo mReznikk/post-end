@@ -1,3 +1,5 @@
+import { QUIZ } from './quiz-data.js';
+
 const questionBox = document.getElementById('question');
 const resultBox = document.getElementById('result');
 const quizTitle = document.getElementById('quiz-title');
@@ -23,7 +25,7 @@ if (checkElements()) {
 }
 
 function checkElements() {
-  return typeof QUIZ !== 'undefined' && questionBox && resultBox;
+  return questionBox && resultBox;
 }
 
 function startQuiz() {

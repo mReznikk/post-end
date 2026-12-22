@@ -77,7 +77,7 @@ Change these in `main.css` only; page stylesheets don't repeat them at breakpoin
 - `.infected` + `.quarantine`: a closed or unfinished piece. Blurred, not clickable, with the mold warning sign and the note "Карантин".
 - `sign-mold.svg`: warning sign for quarantine. `sign-radiation.png`: tab icon and avatar.
 
-The full visual guide is `styleguide.html`.
+The full visual guide is `src/styleguide.html`.
 
 ## Breakpoints
 

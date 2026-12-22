@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тесты | Пост-энд</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/tests.css">
+</head>
+<body class="light sage">
+
+<!-- @header current="tests" -->
+
+<main>
+  <section class="intro">
+    <h1>Тесты</h1>
+  </section>
+
+  <section class="stage" id="stage">
+    <canvas id="stage-canvas" role="img" aria-label="Колонии плесени, по одной на каждый тест"></canvas>
+    <div class="stage-bottom">
+      <a class="pill pill-paper" href="test.html" id="start">Начать: Кто ты после конца света?</a>
+      <span>Нажми на колонию, чтобы выбрать тест</span>
+    </div>
+  </section>
+
+  <section class="test-lists">
+    <div>
+      <h2 class="mint">Что ты знаешь</h2>
+      <div class="test-row soon" aria-disabled="true">
+        <i class="dot dot-mint"></i>
+        <div>
+          <h3>Бункер или миф?</h3>
+          <p>Какие убежища существуют на самом деле, а какие придумали.</p>
+          <span class="soon-tag">Скоро</span>
+        </div>
+      </div>
+      <div class="test-row soon" aria-disabled="true">
+        <i class="dot dot-mint"></i>
+        <div>
+          <h3>Как падают империи?</h3>
+          <p>От бронзового века до Рима: что общего у всех падений.</p>
+          <span class="soon-tag">Скоро</span>
+        </div>
+      </div>
+      <div class="test-row soon" aria-disabled="true">
+        <i class="dot dot-mint"></i>
+        <div>
+          <h3>Кто ест пластик?</h3>
+          <p>Грибы и бактерии, которые научились есть пластик.</p>
+          <span class="soon-tag">Скоро</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2 class="blue">Кто ты</h2>
+      <a class="test-row" href="test.html">
+        <i class="dot dot-blue"></i>
+        <div>
+          <h3>Кто ты после конца света?</h3>
+          <p>На Земле ещё кое-что растёт. Всего четыре вида. К какому относишься ты?</p>
+        </div>
+      </a>
+      <div class="test-row soon" aria-disabled="true">
+        <i class="dot dot-blue"></i>
+        <div>
+          <h3>Что ты спасёшь?</h3>
+          <p>У тебя минута и одна сумка. Что возьмёшь?</p>
+          <span class="soon-tag">Скоро</span>
+        </div>
+      </div>
+      <div class="test-row soon" aria-disabled="true">
+        <i class="dot dot-blue"></i>
+        <div>
+          <h3>Где ты спрячешься?</h3>
+          <p>Подвал, лес или толпа?</p>
+          <span class="soon-tag">Скоро</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- @footer -->
+
+<script type="module" src="js/menu.js"></script>
+<script type="module" src="js/highlight.js"></script>
+<script type="module" src="js/tests.js"></script>
+</body>
+</html>
